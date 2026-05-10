@@ -24,6 +24,7 @@ func generateRandomElements(size int) []int {
 		randSlice[i] = int(src.Int63())
 	}
 	return randSlice
+
 }
 
 // maximum returns the maximum number of elements.
